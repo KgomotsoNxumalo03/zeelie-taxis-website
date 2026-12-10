@@ -194,3 +194,5 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .tripadvisor-reviews .TA_selfserveprop{max-width:100%;overflow-x:auto;min-height:200px}
 .tripadvisor-reviews .tripadvisor-all{margin-top:20px}
 .facebook-embed-wrap iframe{max-width:340px}
+
+.facebook-embed-wrap{min-height:120px}.facebook-embed-wrap iframe{height:120px;min-height:120px}.facebook-latest{display:block;padding:14px 16px;background:#1877f2;color:#fff;font-size:14px;font-weight:700;text-align:center;margin-top:16px}
