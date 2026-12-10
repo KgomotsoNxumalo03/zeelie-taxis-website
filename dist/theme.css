@@ -204,3 +204,5 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .fleet-table .group-request{border-top-color:#d2cecb}
 .facebook-embed-wrap{min-height:650px}
 .facebook-embed-wrap iframe{height:650px;min-height:650px}
+
+.fleet .group-request{border-top:0;padding-top:0}
