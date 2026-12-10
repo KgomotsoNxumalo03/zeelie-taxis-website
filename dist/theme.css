@@ -106,3 +106,5 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .fleet-guide{padding-bottom:clamp(8px,1vw,16px)}
 .fleet-table>p{margin-bottom:0}
 .fleet-guide + .explore .explore-head{padding-top:clamp(12px,1.5vw,24px)}
+
+.brand-wordmark{display:flex;flex-direction:column;font-family:Manrope,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:.08em}.brand-wordmark small{font-size:12px;font-weight:600;letter-spacing:.02em;margin-top:5px}
