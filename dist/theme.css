@@ -187,3 +187,10 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .social-story-links{flex-wrap:wrap}
 @media(max-width:1100px){.social-embed-grid{grid-template-columns:1fr}.instagram-embeds{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none;overflow:visible}.tripadvisor-reviews{width:100%;max-width:640px;margin-inline:auto}}
 @media(max-width:700px){.instagram-embeds{grid-template-columns:1fr;max-height:690px;overflow-y:auto}}
+
+/* Live platform widgets */
+.instagram-embeds{display:block;max-height:none;overflow:visible}
+.instagram-embeds iframe{height:690px}
+.tripadvisor-reviews .TA_selfserveprop{max-width:100%;overflow-x:auto;min-height:200px}
+.tripadvisor-reviews .tripadvisor-all{margin-top:20px}
+.facebook-embed-wrap iframe{max-width:340px}
