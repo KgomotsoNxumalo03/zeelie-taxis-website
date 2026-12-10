@@ -168,3 +168,22 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .destinations .destination-grid p{font-size:14px;line-height:1.6;margin:0}
 @media(max-width:900px){.destinations{padding:32px 6vw}.destinations .destination-intro{grid-template-columns:1fr;gap:0;margin-bottom:20px}.destination-intro>p:last-child{grid-column:1;grid-row:auto;margin-top:14px}.destinations .destination-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}}
 @media(max-width:560px){.destinations .destination-grid{grid-template-columns:1fr}.destinations .destination-grid article{padding:14px 0}.destinations .destination-grid h3{font-size:18px}}
+
+/* Tripadvisor reviews alongside social posts */
+.social-embed-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.instagram-embeds{grid-template-columns:1fr;max-height:690px;overflow-y:auto}
+.tripadvisor-rating{padding:8px 0 20px;border-bottom:1px solid #e4ddd2}
+.tripadvisor-rating>strong{font:700 42px/1.2 "Playfair Display",serif;color:var(--brand-wine)}
+.tripadvisor-rating small{font:500 18px Manrope,sans-serif;color:#615a54}
+.tripadvisor-rating p,.tripadvisor-selection,.tripadvisor-updated{font-size:14px;line-height:1.6;color:#615a54}
+.tripadvisor-rating p{margin:6px 0 0}
+.tripadvisor-selection{margin:20px 0 4px}
+.tripadvisor-reviews figure{margin:0;padding:20px 0;border-bottom:1px solid #e4ddd2}
+.tripadvisor-reviews blockquote{margin:0 0 12px;font:600 18px/1.6 "Playfair Display",serif;overflow-wrap:anywhere}
+.tripadvisor-reviews figcaption{display:flex;flex-direction:column;gap:5px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.tripadvisor-reviews figcaption span{color:#615a54}
+.tripadvisor-updated{margin:20px 0}
+.tripadvisor-all{display:block;background:var(--brand-burgundy);color:#fff;padding:14px 16px;font-size:14px;font-weight:700;text-align:center}
+.social-story-links{flex-wrap:wrap}
+@media(max-width:1100px){.social-embed-grid{grid-template-columns:1fr}.instagram-embeds{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none;overflow:visible}.tripadvisor-reviews{width:100%;max-width:640px;margin-inline:auto}}
+@media(max-width:700px){.instagram-embeds{grid-template-columns:1fr;max-height:690px;overflow-y:auto}}
