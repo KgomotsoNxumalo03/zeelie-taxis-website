@@ -153,3 +153,6 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .header-wordmark span{margin-top:7px;font:500 9px/1 Manrope,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#f1d6d0}
 @media(max-width:900px){.header-wordmark strong{font-size:22px}.header-wordmark span{font-size:7px;letter-spacing:.22em}.site-header{gap:12px}}
 @media(max-width:560px){.header-wordmark strong{font-size:18px;letter-spacing:.16em}.header-wordmark span{margin-top:5px;font-size:6px;letter-spacing:.16em}}
+
+.brand-wordmark{display:flex;flex-direction:column;font-family:Manrope,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:.08em}.brand-wordmark small{font-size:12px;font-weight:600;letter-spacing:.02em;margin-top:5px}
+.site-header .brand{width:auto;flex-basis:auto;min-width:150px}.hero-card small{display:block;font-size:10px;margin-top:6px}
