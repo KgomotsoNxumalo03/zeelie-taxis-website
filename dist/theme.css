@@ -196,3 +196,11 @@ footer>p,footer>small,.photo-credit-footer{color:#c9c0b6;opacity:1}
 .facebook-embed-wrap iframe{max-width:340px}
 
 .facebook-embed-wrap{min-height:120px}.facebook-embed-wrap iframe{height:120px;min-height:120px}.facebook-latest{display:block;padding:14px 16px;background:#1877f2;color:#fff;font-size:14px;font-weight:700;text-align:center;margin-top:16px}
+
+/* Larger group enquiries */
+.group-request{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;margin-top:26px;padding-top:22px;border-top:1px solid #ffffff28}
+.group-request p{margin:0;font-size:16px;line-height:1.5}
+.group-request .btn{position:static;display:inline-flex;justify-content:center;font-size:14px;line-height:1.4;padding:14px 20px;max-width:100%;text-align:center}
+.fleet-table .group-request{border-top-color:#d2cecb}
+.facebook-embed-wrap{min-height:650px}
+.facebook-embed-wrap iframe{height:650px;min-height:650px}
